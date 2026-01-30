@@ -1,0 +1,44 @@
+Privacy Policy — Dhol Wala
+
+Dhol Wala respects your privacy and is committed to protecting your personal information.
+
+Information We Collect
+
+When you sign up, we collect:
+
+Full Name
+
+Email Address
+
+Phone Number
+
+Password
+
+Your password is securely encrypted and stored using Firebase Authentication.
+
+How We Use Your Information
+
+To create and manage your account
+
+To allow login and password reset
+
+To process event bookings (Barat, Mehndi, Birthday, Custom Events)
+
+To send booking details to the service owner so they can contact you
+
+Data Security
+
+We use Firebase security measures to protect your data from unauthorized access.
+
+Data Sharing
+
+Your booking details are shared only with the event service owner for contact and service purposes. We do not sell or rent your data.
+
+Changes to This Policy
+
+We may update this Privacy Policy from time to time.
+
+Contact Us
+
+If you have any questions, contact us at:
+daniiiraja776@gmail.com
