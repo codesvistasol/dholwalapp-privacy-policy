@@ -30,9 +30,9 @@ Data Security
 
 We use Firebase security measures to protect your data from unauthorized access.
 
-Data Sharing
+Data Stored
 
-Your booking details are shared only with the event service owner for contact and service purposes. We do not sell or rent your data.
+Your booking details are  only stored in firebase
 
 Changes to This Policy
 
@@ -41,4 +41,5 @@ We may update this Privacy Policy from time to time.
 Contact Us
 
 If you have any questions, contact us at:
+
 daniiiraja776@gmail.com
